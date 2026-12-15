@@ -1,0 +1,803 @@
+[
+  {
+    "title_id": "CUSA00018",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00018.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00018.png",
+    "bytes": 342996,
+    "sha256": "4ffe6d53627dfb52b69cfb5e2fdb7be2feefcbb8e05fd48335f4f21917d4c3f5",
+    "git_sha": "d27f1e9cd343a07c8f73bed8d622108d78a27d3d"
+  },
+  {
+    "title_id": "CUSA00049",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00049.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00049.png",
+    "bytes": 789853,
+    "sha256": "a324a35fc78cea58ea05b986f0084634076b2b61f1833ee05a723a25e8022b4f",
+    "git_sha": "c8cd3d3082b94f284877b1f234445dc500d47f38"
+  },
+  {
+    "title_id": "CUSA00076",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00076.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00076.png",
+    "bytes": 50555,
+    "sha256": "8f32cfa13c6238e77355349f7a69abe6e30e537577fc03e72c934ac24a25a1cd",
+    "git_sha": "a5fcef193c7e6d8a246f4482bc3a40a17cd641a1"
+  },
+  {
+    "title_id": "CUSA00104",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00104.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00104.png",
+    "bytes": 363479,
+    "sha256": "52c886148918d2d06f6596d046c3ca6286151d623d0cf2f35fbdbc45395440f8",
+    "git_sha": "8498937946badebdf38b7f505df51140238ea6a8"
+  },
+  {
+    "title_id": "CUSA00419",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00419.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00419.png",
+    "bytes": 433618,
+    "sha256": "8e2e8f128251a1d42a35996157c9de6c4ee3965c5fc2f882de1f45c1cf51f034",
+    "git_sha": "989e026d15da716faf339b569d33c5cbcd810414"
+  },
+  {
+    "title_id": "CUSA00433",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00433.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00433.png",
+    "bytes": 363533,
+    "sha256": "4c3c6e468abb06721914fbcbbf503a136e050f64dbb429f835b7614acdd3ac93",
+    "git_sha": "6f8b76ef5b61eb66958c10d67d1c5c79ee6977b7"
+  },
+  {
+    "title_id": "CUSA00575",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00575.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00575.png",
+    "bytes": 400858,
+    "sha256": "009b2e6bf51443192095fd869bbd4dc9948a5e4baf98a4fc42d80f1a2e961fe3",
+    "git_sha": "fdf7a1f1689bdfff55a5d36c4ede5a70d0e0486c"
+  },
+  {
+    "title_id": "CUSA00924",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA00924.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA00924.png",
+    "bytes": 537634,
+    "sha256": "876aac72bcfd5ac0a7826a996ac89be20b4340f3ddc4c149aa57a825014ef67d",
+    "git_sha": "46afad10817c1816d122015095e18c0c8ab39120"
+  },
+  {
+    "title_id": "CUSA01106",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA01106.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA01106.png",
+    "bytes": 511981,
+    "sha256": "16d11319192d136f0182dc1ebb32016543f2b8aab02caf07d2ab9846a8662f0b",
+    "git_sha": "054cd8101d094988d4c62d46f2114f227a96b4db"
+  },
+  {
+    "title_id": "CUSA01589",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA01589.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA01589.png",
+    "bytes": 292424,
+    "sha256": "775d4887bc0bc2bf830169e98b37e245cd4ed01c4f63bf1f30f3e488c0301ead",
+    "git_sha": "885e17509588072205f323633b55d3269c97e3ed"
+  },
+  {
+    "title_id": "CUSA01615",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA01615.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA01615.png",
+    "bytes": 118301,
+    "sha256": "b5916be6c52fb35e909eebb5b8d8ce0ece4374a0debcbe30adc8dc8080a86bc6",
+    "git_sha": "b16e25c823aae9f2ad2b8713597a633489ec5507"
+  },
+  {
+    "title_id": "CUSA01829",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA01829.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA01829.png",
+    "bytes": 222575,
+    "sha256": "07a60308c86a2b451ed2d09a3f24f58b349cb4fe1a8651fca9bdc0a7b42a4076",
+    "git_sha": "cc3b50c08bd0ba9a4e4b7aa8785de09bc8a21dd4"
+  },
+  {
+    "title_id": "CUSA02134",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA02134.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA02134.png",
+    "bytes": 322759,
+    "sha256": "db619cc5ea4cf147ac5320a364a518361364ee673e37a38f980c0fa43273170b",
+    "git_sha": "e36f863b590456ebf6a674d1e70dee9e3151b85d"
+  },
+  {
+    "title_id": "CUSA02168",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA02168.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA02168.png",
+    "bytes": 331016,
+    "sha256": "04cc1d6e6d70765a6dad0426417ba28e6672c59dfaa6d6cd6f7f77d8f41dfe82",
+    "git_sha": "80c7805d3fbc7eddf19e9e500ced458d3fd72dcb"
+  },
+  {
+    "title_id": "CUSA02290",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA02290.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA02290.png",
+    "bytes": 5086,
+    "sha256": "cde3a7970136e6121e16cf8cfbce1943ecc492996f6b51542a817562f818528b",
+    "git_sha": "7c7531d3328f7cd08ca1a28151d70a0c297d4608"
+  },
+  {
+    "title_id": "CUSA02902",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA02902.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA02902.png",
+    "bytes": 498484,
+    "sha256": "f32b345478744f5fffa38ec82c9275a297c30cb01ae52bdd1ab3e58d0913e034",
+    "git_sha": "8c43d4a2f19b2661a270adc7911e7e8c110d5767"
+  },
+  {
+    "title_id": "CUSA03041",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA03041.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA03041.png",
+    "bytes": 344956,
+    "sha256": "6f1b76f39e774ab42c74baecb73ec28d4e1e10270cbfe520493a5bf80f596520",
+    "git_sha": "307bdb451718f57c4a4fbb2c345014305b596707"
+  },
+  {
+    "title_id": "CUSA03173",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA03173.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA03173.png",
+    "bytes": 532193,
+    "sha256": "f937e9ed0e8f6d7c3f09b52bb2233f133a9a25a1450a9a237e0e9145154a75a1",
+    "git_sha": "c0f72acfabe013ba6a6fa1233e8372e1dc8de5e4"
+  },
+  {
+    "title_id": "CUSA03178",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA03178.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA03178.png",
+    "bytes": 317976,
+    "sha256": "3e6c14d4b1dc6fcfa84230736f1776e9e675c7a03f48e8fa74181ae6be8f753f",
+    "git_sha": "34f1167ac6d8e57898f99eb3bef44459bf30274f"
+  },
+  {
+    "title_id": "CUSA03589",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA03589.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA03589.png",
+    "bytes": 318995,
+    "sha256": "a8e1889ae1469c20766fb712042b21107e532450b28f53f689eb19ce719c0af9",
+    "git_sha": "128ab31c7f13881bcda58c08670e403a1794aef3"
+  },
+  {
+    "title_id": "CUSA03617",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA03617.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA03617.png",
+    "bytes": 581067,
+    "sha256": "d1a2e3dde8e39430aad56e31aea35d88e926e55dfcd9894b7790c3aeb1de0e40",
+    "git_sha": "71b0d59802d49ad9183830da5a0388f3ff9ba4e5"
+  },
+  {
+    "title_id": "CUSA04273",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA04273.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA04273.png",
+    "bytes": 103355,
+    "sha256": "06a255d78965b258210a8f6e74cffb67b6392051cc0e7f4f8daac1ceb6daaf58",
+    "git_sha": "48b078a67cc3ac8a9dd06f40d0590bae4a4e868c"
+  },
+  {
+    "title_id": "CUSA04762",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA04762.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA04762.png",
+    "bytes": 367735,
+    "sha256": "f83ac8aecfe2f9ff7ae22d62efcd9ff5a8cabdb01c6e6bc5bfbebebbefa9a425",
+    "git_sha": "af265ef606e7263574f97afe74e6ee4a9bb1ce54"
+  },
+  {
+    "title_id": "CUSA04943",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA04943.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA04943.png",
+    "bytes": 807754,
+    "sha256": "b7127fa48f85b10b2dcad0f845f8a6530de4c336ad74d73cc0ad1b935ddc2d3c",
+    "git_sha": "242ffa65ff056182a2f26d3a54582f56778604a0"
+  },
+  {
+    "title_id": "CUSA05088",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA05088.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA05088.png",
+    "bytes": 297957,
+    "sha256": "dea37fbf741539adf0899f5f9176a9e10df5f62dca68df1abfb9815477f42e01",
+    "git_sha": "5dfad1d255587477cd194022286f5b0b6bad6707"
+  },
+  {
+    "title_id": "CUSA05170",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA05170.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA05170.png",
+    "bytes": 495154,
+    "sha256": "5db2492b77b9ca7f9bc6929f9b0671dd45526d4b61326cd896bfc8312f35c308",
+    "git_sha": "b48bc1a543c9edafd7d30facb3bc8a61fd89522c"
+  },
+  {
+    "title_id": "CUSA05220",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA05220.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA05220.png",
+    "bytes": 393352,
+    "sha256": "1b86dbf44a69af630a7ec521f5f9961a9d2dbe2f987f282ab962d168f7798b30",
+    "git_sha": "ba15e03bcda7f5cbf24b57eb5e7eccf8dd3b57e8"
+  },
+  {
+    "title_id": "CUSA05610",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA05610.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA05610.png",
+    "bytes": 235113,
+    "sha256": "436e52ef4d360c19810308d85632d8da6acb1c4114b6e99a1e074622b9cce074",
+    "git_sha": "e36b80b7b92ecbe1b270643a904e1cf8f2081bdc"
+  },
+  {
+    "title_id": "CUSA05770",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA05770.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA05770.png",
+    "bytes": 498039,
+    "sha256": "c8ab0322ab01ece03ee2e9aa5f78f9294232aea28ceed0956ea65814772f7ee4",
+    "git_sha": "49d889860915c07467347318f6f22be2421367de"
+  },
+  {
+    "title_id": "CUSA05969",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA05969.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA05969.png",
+    "bytes": 84839,
+    "sha256": "0ef0fda990639933a0399d727a53564c5f9a40727f86440da15dd85f6175e7cf",
+    "git_sha": "c2f44e986b8070b5851df5a8344c25e2ba99491b"
+  },
+  {
+    "title_id": "CUSA06740",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA06740.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA06740.png",
+    "bytes": 789851,
+    "sha256": "de014f5ce058820c5e8e1859e3017a03a474e5ee161c5d2c4305c9710aeb37fa",
+    "git_sha": "b881c320d07c6d76243f3483d3ffb717e15feae7"
+  },
+  {
+    "title_id": "CUSA06782",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA06782.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA06782.png",
+    "bytes": 537564,
+    "sha256": "9635991a59c8e995ad2d576271690f6ed884bf42fb80f68c348a83af35dfe03e",
+    "git_sha": "fe0c6819e3303d9c0cd06f6721e7cdfdc2ad1890"
+  },
+  {
+    "title_id": "CUSA07321",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA07321.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA07321.png",
+    "bytes": 131004,
+    "sha256": "b9dbe5c1cdebf05feda7ca420b45825d9d8cc6fe4dd344ae640f9a58a6c65e35",
+    "git_sha": "0aba207641118e602f4a7e8b93f5ec3f6cbc157c"
+  },
+  {
+    "title_id": "CUSA07439",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA07439.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA07439.png",
+    "bytes": 461806,
+    "sha256": "504aeaf87e648236e17de8c91693a8a7a413091dfe7199d197fae2453ede34bd",
+    "git_sha": "28d782acffa1726eef569de1b462394f413746ce"
+  },
+  {
+    "title_id": "CUSA07816",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA07816.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA07816.png",
+    "bytes": 251967,
+    "sha256": "32cb3df9264f3680f75a78536630c090db06c2c177f970b84043b5137e6257f6",
+    "git_sha": "3d5cf1225eb571210da13fb24a76fc59842ff705"
+  },
+  {
+    "title_id": "CUSA08124",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08124.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08124.png",
+    "bytes": 457026,
+    "sha256": "769a8bc65d05a0eb737b0466e27fef1afe27abaf6253bcbae0bb673fcccec852",
+    "git_sha": "857f22c1b21293cc28143f53e0f7c706e04dec92"
+  },
+  {
+    "title_id": "CUSA08216",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08216.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08216.png",
+    "bytes": 397296,
+    "sha256": "936cf8d0580f262b8a20e636a757c4a06ba07ce98a8620f1023dbba5f4f25208",
+    "git_sha": "288630edfc5b599c3afc2d844eac56f22cba732f"
+  },
+  {
+    "title_id": "CUSA08519",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08519.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08519.png",
+    "bytes": 344956,
+    "sha256": "6f1b76f39e774ab42c74baecb73ec28d4e1e10270cbfe520493a5bf80f596520",
+    "git_sha": "307bdb451718f57c4a4fbb2c345014305b596707"
+  },
+  {
+    "title_id": "CUSA08724",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08724.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08724.png",
+    "bytes": 474064,
+    "sha256": "59504b48affd5b1c313c832af6bd3a019362ed4b783716d4c123ed813c53cc4e",
+    "git_sha": "98856962dd8efc7dc1615f300c81cbd4b6e8755f"
+  },
+  {
+    "title_id": "CUSA08798",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08798.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08798.png",
+    "bytes": 113270,
+    "sha256": "855a2fe6e7720761363a4a9b43fc073848d8d98275fbc8ed84f75e5660135b9d",
+    "git_sha": "12f0c2a2ebc88d58ab9f5057b969edf5eab6a23d"
+  },
+  {
+    "title_id": "CUSA08829",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08829.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08829.png",
+    "bytes": 400312,
+    "sha256": "a004687b2c8315f2085d340efaa48f8830a493297fa3b9e353cb722e4403e283",
+    "git_sha": "343de8178c2bee831f1a22082ace87eba962971b"
+  },
+  {
+    "title_id": "CUSA08956",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA08956.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA08956.png",
+    "bytes": 523506,
+    "sha256": "b622cd8ab95bcc8d011554e6260ca94047a42fad6e0713cf588e7a0cadc3322b",
+    "git_sha": "a5114d1791c159f26cfbd8fa59826f7df6cdbff0"
+  },
+  {
+    "title_id": "CUSA09311",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA09311.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA09311.png",
+    "bytes": 454314,
+    "sha256": "416490e01a97b0232a4f34da2a165f91fbd8cd8a1628d413ee9130404def017a",
+    "git_sha": "5ec176dd818d00d60d9f00a5c908ef315ef20de9"
+  },
+  {
+    "title_id": "CUSA09473",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA09473.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA09473.png",
+    "bytes": 407311,
+    "sha256": "8d6191f93aa3031b650b08b02f19123d10b649771dd3f1209f12a8b10bdbeed4",
+    "git_sha": "ff5db2667c8ce255bebbea9d318d9bf4da529f56"
+  },
+  {
+    "title_id": "CUSA10213",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA10213.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA10213.png",
+    "bytes": 577781,
+    "sha256": "5ea4a46f47a74c82a715f14d7bfa3c256f63fd72a12336f524c820e553d39a34",
+    "git_sha": "a2bb4c835a4ac5c882b738c02a7cc28044bbab22"
+  },
+  {
+    "title_id": "CUSA10410",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA10410.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA10410.png",
+    "bytes": 394404,
+    "sha256": "1855b66b18c272013c41339558ddb434a16c5af6caa447480f7e546bbdbd7886",
+    "git_sha": "424b267899ff1ca48e59a18105cadc5124855b3e"
+  },
+  {
+    "title_id": "CUSA10486",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA10486.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA10486.png",
+    "bytes": 478295,
+    "sha256": "79190d48ebf5492e86d466557d6c5c0f22bb3d4e08f83ca909115fc0e603bbde",
+    "git_sha": "914dc6293da3ab33013a27926c029119b65acb04"
+  },
+  {
+    "title_id": "CUSA10688",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA10688.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA10688.png",
+    "bytes": 350650,
+    "sha256": "3d1a5389050e6b50a55232270d77abbbb93ce81b229d0df08c8f68d619f2032b",
+    "git_sha": "9b2926b2a661e1f220372fc7d7196f8c53f05cc9"
+  },
+  {
+    "title_id": "CUSA10738",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA10738.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA10738.png",
+    "bytes": 345447,
+    "sha256": "6f56ae2e353e2d4157f0a8b93ebe7f3049b81ad21d424514b6e7eaed0f844680",
+    "git_sha": "cae55cbbc0206a8e0e9c4de1e8a850c08e371ed7"
+  },
+  {
+    "title_id": "CUSA11100",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA11100.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA11100.png",
+    "bytes": 212469,
+    "sha256": "ff7751b367a5c90f1791ef4e5e7ec3ea29a5688f93f2348b7095882c3ddf8491",
+    "git_sha": "1e775eea683f203dc57450f4e756a0123bb8fcb1"
+  },
+  {
+    "title_id": "CUSA11230",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA11230.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA11230.png",
+    "bytes": 574800,
+    "sha256": "4ddd7cd2df18bb5ecd6b69bcfd13e0197bd3836fe9c579b10db8ce50a9255253",
+    "git_sha": "86432f16feac0c050cd117049c7575182cb32e80"
+  },
+  {
+    "title_id": "CUSA11560",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA11560.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA11560.png",
+    "bytes": 49855,
+    "sha256": "3a2e5a160b33a14d39f914a84e3a5d34b653efe73dd931c1344e7ba570b0d131",
+    "git_sha": "e8d4d5e1668222f0cec375269267f06db8659688"
+  },
+  {
+    "title_id": "CUSA12025",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA12025.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA12025.png",
+    "bytes": 115550,
+    "sha256": "3fc21bb2f2f1f670144ea37f1de03ea8a91c6924d3bf43b9acf03afb606aacba",
+    "git_sha": "f58669872535e050850ad2d8ef5a2b65a3b08412"
+  },
+  {
+    "title_id": "CUSA12605",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA12605.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA12605.png",
+    "bytes": 350883,
+    "sha256": "a5a910351f3b0c7139c847bcafdcd10fb022bb18ab79b2f73cbb129e9d5b1bca",
+    "git_sha": "ec6031e4d71608cec5275978cc5e088f646407cd"
+  },
+  {
+    "title_id": "CUSA12781",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA12781.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA12781.png",
+    "bytes": 543737,
+    "sha256": "33adce25167c5e90f8b06bbddf9f590fb5dc37242131ad4d74d2d45e35324be3",
+    "git_sha": "8933afb2f7e1ea372f350d385da30a3d14cd942f"
+  },
+  {
+    "title_id": "CUSA13034",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA13034.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA13034.png",
+    "bytes": 109195,
+    "sha256": "491a1c0dc644582550945ad2237fa775f16c653a96393225a7d9e0644c002202",
+    "git_sha": "0fe3f4b989f95274efd72a0f6b48542042534824"
+  },
+  {
+    "title_id": "CUSA13197",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA13197.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA13197.png",
+    "bytes": 511513,
+    "sha256": "7f25cb89d17864c998441740e3d178c2dea743f1602e36fbcdb1bd8ba374a33a",
+    "git_sha": "367a52aaccbf7537f8d5222cd995be71395aeb88"
+  },
+  {
+    "title_id": "CUSA13338",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA13338.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA13338.png",
+    "bytes": 513507,
+    "sha256": "f3540c849ba4a3765bbb4ed7a24aeac9a46e14e3cc6a48519ea9ecf67afb7016",
+    "git_sha": "2e325334e9404323ceb58499ead70a3626ec1483"
+  },
+  {
+    "title_id": "CUSA14030",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA14030.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA14030.png",
+    "bytes": 409915,
+    "sha256": "3db5e3386eb9bd1555fdcb1ab6b0b5c0190d6adaf7d1d3b94735b09f2e566ff5",
+    "git_sha": "c30e2ef58562f2ba2113fbaf358b79c9a23b0403"
+  },
+  {
+    "title_id": "CUSA15010",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA15010.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA15010.png",
+    "bytes": 484751,
+    "sha256": "f2ca095d5b53029401fb9de5d1290ade232710cf00d16c38f2d0167279426a6a",
+    "git_sha": "39863f4bf4f97fb3bdf75b2392284fbc7ca4e971"
+  },
+  {
+    "title_id": "CUSA15526",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA15526.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA15526.png",
+    "bytes": 211525,
+    "sha256": "914f4823d81b3751562cec394979b1a7515fa56e77f945a936d00bc83e659165",
+    "git_sha": "fdf5dc1ffba0242f1f05005ffee427ec8f8130fa"
+  },
+  {
+    "title_id": "CUSA15778",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA15778.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA15778.png",
+    "bytes": 431611,
+    "sha256": "0c8a905fe966b2173aee4f1fc7e12e3eabf962c10c237b8e490513d3f4d84b48",
+    "git_sha": "e4d46c127a328cbb4f718096c11c3b9184df1bf6"
+  },
+  {
+    "title_id": "CUSA17196",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA17196.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA17196.png",
+    "bytes": 269818,
+    "sha256": "4451515c5487b2bd86b22e4059d90430556357aac6e11905fae55ae5a82536ff",
+    "git_sha": "95ab3c9ad0cbfa3ecbb65bc0e48c5e3442770774"
+  },
+  {
+    "title_id": "CUSA17357",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA17357.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA17357.png",
+    "bytes": 290878,
+    "sha256": "6fa7fbac9ebd64947a8aacd7ff16410d7b3976c498d53d56e25d95bdeb9017ab",
+    "git_sha": "99429107ac351c1a790eca123a319f01dd0582fa"
+  },
+  {
+    "title_id": "CUSA17885",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA17885.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA17885.png",
+    "bytes": 447608,
+    "sha256": "15877c8c41b5e296a712562dad55e30a9b381e71e9dc1dae9158a1f8e1206412",
+    "git_sha": "89fa68580cd19cbe9c86a4a59386cbc9e781656b"
+  },
+  {
+    "title_id": "CUSA18201",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA18201.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA18201.png",
+    "bytes": 165405,
+    "sha256": "4b5247c1f5208191624e0fb619573de6764e113c329f3e8137c4dbd8e80e244e",
+    "git_sha": "cb7c759a29c65d872255cdf0bd54e8fd13c79b41"
+  },
+  {
+    "title_id": "CUSA18536",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA18536.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA18536.png",
+    "bytes": 523356,
+    "sha256": "d0ee7e16d4d6726f7f93adeb57a7012c690a57fa532fff1dc7dacb20621feaba",
+    "git_sha": "4aca0c3003b211f7a9389d9f6442bd14f57ed3a7"
+  },
+  {
+    "title_id": "CUSA18600",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA18600.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA18600.png",
+    "bytes": 487280,
+    "sha256": "0dd116790861fcc03e1284dcfbf3906c78c68289ec1c9fd8241b2f1842da5287",
+    "git_sha": "9966cd5244001bec58a98c3398d1fa6c736bab9a"
+  },
+  {
+    "title_id": "CUSA18723",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA18723.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA18723.png",
+    "bytes": 375116,
+    "sha256": "70c7b8ffbe27365ca7664ca469f3d7f6387acb11dc6cfaa9666e2b73effa83a4",
+    "git_sha": "0026dad4c8949514038f6afb643715b2dbb9fc95"
+  },
+  {
+    "title_id": "CUSA20040",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA20040.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA20040.png",
+    "bytes": 124701,
+    "sha256": "de64949a25fe8f027eb168822f28690cd5dc39314b6dab73fff763c3db1cd876",
+    "git_sha": "3aca623db85b3479d87d263d36b958bc38995716"
+  },
+  {
+    "title_id": "CUSA24100",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA24100.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA24100.png",
+    "bytes": 362734,
+    "sha256": "60b15ed6af3fb6f16f917644196880753976fb556ce293fd7fd2cd4decdd6edb",
+    "git_sha": "9039ea7a0db54b7c896d1ae273b74cec7a4d5f52"
+  },
+  {
+    "title_id": "CUSA24767",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA24767.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA24767.png",
+    "bytes": 285899,
+    "sha256": "2b4a3b031ec69d4ef7e37fab49e8c9202ad92064fc104144b19f728734f86ed1",
+    "git_sha": "759bd3e65b2a1b1dc018eda22ada3cd142c022aa"
+  },
+  {
+    "title_id": "CUSA24769",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA24769.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA24769.png",
+    "bytes": 282205,
+    "sha256": "054d615333edc2dd83b34c0d2d6c943c97e279afff89477d6a09c9386947311b",
+    "git_sha": "363ba6badff4c148b7caa09efd26bc332daff2f9"
+  },
+  {
+    "title_id": "CUSA25430",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA25430.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA25430.png",
+    "bytes": 459385,
+    "sha256": "b22c809e7b0b9df80f078a80e5adfb42a816e67d925b3ef8f34e7f92c218107b",
+    "git_sha": "00b1b48acdeda954cbd87cc7fa758aaaf7474741"
+  },
+  {
+    "title_id": "CUSA28186",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA28186.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA28186.png",
+    "bytes": 396158,
+    "sha256": "d46566655b2a56ef658cb217b65fef39309fa43a093397b1526f0cfbdbfb9822",
+    "git_sha": "872adb41a56a69de9fbc9c33bbd837aab57786cc"
+  },
+  {
+    "title_id": "CUSA28561",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA28561.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA28561.png",
+    "bytes": 514583,
+    "sha256": "6c2b1e699e8328562d42feb207afaf4199219a972f36c59e896c4407888e9280",
+    "git_sha": "6a26b837c409cd333cbb1f6be16e7fac2ceb270f"
+  },
+  {
+    "title_id": "CUSA30277",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA30277.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA30277.png",
+    "bytes": 132115,
+    "sha256": "070c8eb26a40015ab0466b65c95e5ca822f2d8ad53c82a2e07c913127639d85d",
+    "git_sha": "af0adafd303438dd28a6f903840d0b0051659bb0"
+  },
+  {
+    "title_id": "CUSA31495",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA31495.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA31495.png",
+    "bytes": 444859,
+    "sha256": "2462e53eb67b88e6f8689558e0fcbf644c75a4afc8c476e2e69a99e01876803e",
+    "git_sha": "7f2dd9fad31c1110c51af2f3e76c6d0dc588d425"
+  },
+  {
+    "title_id": "CUSA31498",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA31498.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA31498.png",
+    "bytes": 554379,
+    "sha256": "644681b0d0455f5abde0d235891d55c832cfc5d978b5b1730f91a78cebad7e5e",
+    "git_sha": "6e537a2dabfed5cca1e486f434d979d993b71100"
+  },
+  {
+    "title_id": "CUSA32137",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA32137.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA32137.png",
+    "bytes": 255908,
+    "sha256": "59227cc56e7cd8850f890ba61acbad3c4dae5f0bf14e45bca913c4ea9b7b92e1",
+    "git_sha": "64d78e93219dcd4e1c55f25325124a2cf602904f"
+  },
+  {
+    "title_id": "CUSA32173",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA32173.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA32173.png",
+    "bytes": 420537,
+    "sha256": "64c7fa741331029d7f5d77926ad445cf3527c6af8041e347bb2e3019760bffcc",
+    "git_sha": "941c6d57b3c811848530dbf86e799d9ca1c0cf05"
+  },
+  {
+    "title_id": "CUSA32599",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA32599.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA32599.png",
+    "bytes": 503478,
+    "sha256": "043dc9074cd87076f690fee7ca843b97a361fd17b76675af7bfe18a3f320aced",
+    "git_sha": "d566b854abb22ddc0065f319a3f21ef1c73e9a68"
+  },
+  {
+    "title_id": "CUSA34119",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA34119.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA34119.png",
+    "bytes": 496404,
+    "sha256": "cc07252c529adb9b636722e78365e1dd3feb2b53b4fa56cf198562183bad7d28",
+    "git_sha": "194bbcf6a551bebf686a0c9164b3750a54203a3d"
+  },
+  {
+    "title_id": "CUSA34384",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA34384.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA34384.png",
+    "bytes": 454048,
+    "sha256": "f83768664d8229621e9938b9bcb3b2cab5864e4e22b55cb8f9053ffc4825a305",
+    "git_sha": "a5781c555cf432e28a7eea21e3fadd0c8c4806f0"
+  },
+  {
+    "title_id": "CUSA42312",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA42312.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA42312.png",
+    "bytes": 356642,
+    "sha256": "fe8067af9e8d74ec5200457f041f5fef1595d526c9d7383da805117f3852c1c9",
+    "git_sha": "9fdc2a8b46a1ee7c6e36f8c91f088c7e3a08588d"
+  },
+  {
+    "title_id": "CUSA42693",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA42693.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA42693.png",
+    "bytes": 28955,
+    "sha256": "1fa63c0579ca33ad638bd86c761b318fd86576315269e6e53cb87fcd7be68a5a",
+    "git_sha": "fb1fbbaab3a3968359e06e8b715db0fff524cd60"
+  },
+  {
+    "title_id": "CUSA45443",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA45443.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA45443.png",
+    "bytes": 490178,
+    "sha256": "0d2328fbd492806c1fe8f170e064e65436746b1b463fc08d92ad4034c677b4c3",
+    "git_sha": "a1bf430fe704438e63afaa0268fe0774ed32f876"
+  },
+  {
+    "title_id": "CUSA47038",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA47038.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA47038.png",
+    "bytes": 512127,
+    "sha256": "82cce28f9f30a83d12e1309819e47722da564fa76b2c9505de8b3d33e89d373f",
+    "git_sha": "836f08dcf47e92475f87b2a91d4958677a4f7f9d"
+  },
+  {
+    "title_id": "CUSA50617",
+    "source": "https://archive.org/download/ps4-fpkg-collection-english-icons/CUSA50617.png",
+    "metadata": "https://archive.org/metadata/ps4-fpkg-collection-english-icons",
+    "path": "ps4/covers/CUSA50617.png",
+    "bytes": 32638,
+    "sha256": "6811b4d8a128ec5004095e430fd53478bf3d3ad96931f5963a8a3fbb3e9d6d7a",
+    "git_sha": "bf4e739e3399de8c4289fed66d7dda0798e35886"
+  }
+]
